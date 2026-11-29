@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pedido>
+  <numero>PED-0001</numero>
+  <fornecedor>Fornecedor Exemplo 01</fornecedor>
+  <data>2024-04-01</data>
+  <itens>
+    <item>
+      <codigo>ITEM-001</codigo>
+      <descricao>Produto fictício A</descricao>
+      <quantidade>10</quantidade>
+      <preco_unitario>25.50</preco_unitario>
+    </item>
+    <item>
+      <codigo>ITEM-002</codigo>
+      <descricao>Produto fictício B</descricao>
+      <quantidade>4</quantidade>
+      <preco_unitario>110.00</preco_unitario>
+    </item>
+  </itens>
+  <total>695.00</total>
+</pedido>

@@ -1,0 +1,15 @@
+DOCUMENTO DE AUDITORIA (EXEMPLO FICTÍCIO)
+
+Este documento contém somente dados fictícios, criados para testes
+do AWS Transfer Family.
+
+Referência: AUD-2024-001
+Período avaliado: 01/01/2024 a 31/03/2024
+Escopo: processos fictícios de recebimento e de pagamento
+
+Resumo das constatações:
+1. Os registros de acesso foram revisados sem divergências.
+2. Foram encontradas duas observações de baixa criticidade.
+3. Recomenda-se manter a revisão trimestral dos acessos.
+
+Conclusão: o ambiente fictício atende aos controles avaliados.

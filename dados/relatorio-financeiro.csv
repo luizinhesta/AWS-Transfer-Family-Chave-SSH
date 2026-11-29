@@ -1,0 +1,9 @@
+data,centro_custo,descricao,tipo,valor_brl
+2024-01-05,CC-100,Licenciamento de software fictício,despesa,1500.00
+2024-01-12,CC-200,Venda de serviço fictício A,receita,8200.50
+2024-01-19,CC-100,Material de escritório fictício,despesa,340.75
+2024-02-02,CC-300,Venda de serviço fictício B,receita,12750.00
+2024-02-14,CC-200,Manutenção de equipamentos fictícia,despesa,2890.90
+2024-02-27,CC-300,Consultoria fictícia,receita,5400.00
+2024-03-08,CC-100,Serviços de nuvem fictícios,despesa,4120.35
+2024-03-21,CC-200,Venda de serviço fictício C,receita,9300.25
